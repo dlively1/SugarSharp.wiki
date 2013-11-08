@@ -1,8 +1,8 @@
 The SugarSharp library contains several useful extension methods for formatting data for the SugarCRM API.
 
 ##DateTime Formatting
-ToSugarDateString() -- converts to date string
-ToSugarDateTimeString() -- converts datetime to UTC and formats to proper string
+* ToSugarDateString() -- converts to date string
+* ToSugarDateTimeString() -- converts datetime to UTC and formats to proper string
 ```c#
 DateTime now = DateTime.Now;
             
