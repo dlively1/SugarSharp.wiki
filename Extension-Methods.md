@@ -25,7 +25,7 @@ catch (SugarException e)
 }
 ```
 
-##Multi-select Formatting
+##Multi-Select Formatting
 
 This extension methods converts a List<string> into a proper formatted multi-select string to be inserted through the API.
 
