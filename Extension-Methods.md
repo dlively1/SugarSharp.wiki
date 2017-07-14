@@ -1,6 +1,6 @@
 The SugarSharp library contains several useful extension methods for formatting data for the SugarCRM API.
 
-##DateTime Formatting
+## DateTime Formatting
 * ToSugarDateString() -- converts to date string
 * ToSugarDateTimeString() -- converts datetime to UTC and formats to proper string
 ```c#
@@ -25,7 +25,7 @@ catch (SugarException e)
 }
 ```
 
-##Multi-Select Formatting
+## Multi-Select Formatting
 
 This extension methods converts a List<string> into a proper formatted multi-select string to be inserted through the API.
 
